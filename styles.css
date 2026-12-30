@@ -222,6 +222,7 @@ section[id]{scroll-margin-top:88px}
 @keyframes hover{50%{transform:translateY(-12px)}}
 .medallion{
   position:relative;z-index:2;width:100%;aspect-ratio:1/1;border-radius:50%;overflow:hidden;
+  display:flex;align-items:flex-start;justify-content:center;padding-block-start:8.5%;
   transform-origin:50% 55%;will-change:transform;
   filter:drop-shadow(0 26px 40px rgba(60,40,34,.20));
   transform:translate3d(calc(var(--px) * 16px),calc(var(--py) * 11px + var(--sy) * 1px),0) scale(var(--sc));
@@ -230,8 +231,8 @@ section[id]{scroll-margin-top:88px}
   content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
   box-shadow:inset 0 0 0 1px rgba(29,18,16,.14),inset 0 0 24px rgba(29,18,16,.05);
 }
-.medallion picture{display:block;width:100%;height:100%}
-.medallion .hero__photo{width:100%;height:100%;object-fit:cover;object-position:50% 0;max-width:none}
+.medallion picture{display:block;width:83.6%;height:auto}
+.medallion .hero__photo{display:block;width:100%;height:auto;max-width:none}
 .halo{
   position:absolute;z-index:1;inset-block-start:4%;inset-inline-start:50%;
   transform:translate(-50%,calc(var(--py) * 24px)) scale(var(--glow));
